@@ -5,5 +5,6 @@ This is a EU-centric Resume/CV template I like, using a fake persona.
 ---
 
 
-<img width="650" height="838" alt="image" src="https://github.com/user-attachments/assets/af0fefeb-a9e4-4c2c-b37f-919fe58baf3a" />
+<img width="650" height="839" alt="image" src="https://github.com/user-attachments/assets/a0be2a35-65e0-4e99-8491-6414a5f517c6" />
+
 
