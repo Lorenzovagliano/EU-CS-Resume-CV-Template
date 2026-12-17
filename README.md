@@ -1,6 +1,6 @@
 # Remo's Resume/CV
 
-This is a EU-centric Resume/CV template I like, using a fake persona.
+This is a EU-centric Resume/CV template I like, using a fake persona. More appropriate for recent grads or students.
 
 ---
 
