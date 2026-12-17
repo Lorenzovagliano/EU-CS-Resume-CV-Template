@@ -1,0 +1,188 @@
+%-------------------------
+% Resume in Latex
+% Author : Your Name
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[a4,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.7in}
+\addtolength{\evensidemargin}{-0.7in}
+\addtolength{\textwidth}{1.4in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.1in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge \scshape Remo Valois} \\ \vspace{1pt}
+    \small removalois@proton.me $|$ \href{https://linkedin.com/in/removalois/}{\underline{linkedin.com/in/removalois}} $|$
+    \href{https://github.com/removalois}{\underline{github.com/removalois}} $|$ \textbf{EU National (Italy)}
+\end{center}
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {EPFL -- École Polytechnique Fédérale de Lausanne}{Lausanne, Switzerland}
+      {BSc in Computer Science (GPA: 5.62/6)}{2022 -- 2025}
+  \resumeSubHeadingListEnd
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Google}{Zurich, Switzerland}
+      {Software Engineer (Workspace AI)}{Dec 2025 -- Present}
+      \resumeItemListStart
+        \resumeItem{Built core components of the agent runtime behind Google Workspace Studio, executing Gemini-planned flows across Gmail, Chat, Drive and Calendar as durable, resumable workflows on Spanner with exactly-once semantics for tool side effects.}
+        \resumeItem{Enabled customer-hosted MCP servers as Studio agent tools, with OAuth delegation and domain-level admin policies.}
+        \resumeItem{Engineered an offline eval pipeline with LLM judges over synthetic enterprise tenants, gating Gemini model upgrades.}
+        \resumeItem{Reduced p95 agent step latency by 38\% by parallelizing independent tool calls and speculatively prefetching context.}
+        \resumeItem{Partnered with PMs and 20+ Gemini Alpha enterprise customers to turn agent failure modes into eval suites and roadmap proposals, presenting quarterly reliability and launch reviews to Workspace engineering directors and the product area VP.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Google}{Zurich, Switzerland}
+      {Software Engineering Intern (YouTube)}{Jun 2025 -- Nov 2025}
+      \resumeItemListStart
+        \resumeItem{Scaled YouTube's likeness detection to all YouTube Partner Program creators, matching upload face tracks with ScaNN.}
+        \resumeItem{Built a match prioritization model ranking flagged videos by synthetic-face likelihood, raising precision@10 from .58 to .74.}
+        \resumeItem{Optimized face track extraction in C++ by batching detector and embedder inference on TPUs, cutting compute by 31\%.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Mistral AI}{Paris, France}
+      {Software Engineering Intern (Agents)}{Dec 2024 -- May 2025}
+      \resumeItemListStart
+        \resumeItem{Built the stateful conversations backend of the Agents API, persisting histories, tool calls and handoffs in PostgreSQL.}
+        \resumeItem{Developed the code execution connector, running untrusted Python in Firecracker microVMs with 140ms cold starts.}
+        \resumeItem{Built a function calling evaluation harness over 3k multi-turn agentic trajectories, used in Mistral Medium 3 post-training.}
+        \resumeItem{Improved the document library's RAG with Mistral OCR parsing and hybrid search, raising recall@10 from .71 to .84.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {ESA -- European Space Agency}{Darmstadt, Germany}
+      {Software Engineering Intern (Space Debris Office)}{Jun 2024 -- Nov 2024}
+      \resumeItemListStart
+        \resumeItem{Built Orbit-Watch, the Space Debris Office's first ML-driven conjunction triage tool at ESOC, forecasting the final collision probability of Sentinel, Swarm and Cryosat-2 conjunctions from early CDM sequences with gradient boosted ensembles.}
+        \resumeItem{Reduced false alerts by 27\% at 99\% recall of high-risk events, cutting the manual screening load of on-call analysts.}
+        \resumeItem{Rewrote the Monte Carlo collision probability engine in C++ with SIMD and pybind11, accelerating sensitivity runs 35x.}
+        \resumeItem{Developed a triage dashboard with FastAPI, React and PostgreSQL, ingesting CDMs from Space-Track to plot risk trends.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \resumeSubHeadingListStart
+
+      \resumeProjectHeading
+          {\textbf{\href{https://github.com/afontaine/bedrockmd}{BedrockMD}} $|$ \emph{Rust, GPUI, Wasmtime, WebAssembly, Tree-sitter, Tantivy}}{}
+          \resumeItemListStart
+            \resumeItem{\textit{A fully open-source, local-first ObsidianMD alternative in Rust, with a GPU-rendered UI and a native Rust plugin API.}}
+            \resumeItem{Built a GPU-rendered Markdown editor on Zed's GPUI with rope buffers, incremental Tree-sitter parsing and live preview.}
+            \resumeItem{Designed a sandboxed plugin API on the WebAssembly Component Model, compiling Rust plugins to wasm32-wasip2 and running them in Wasmtime with WIT-defined, capability-scoped access to vault, editor and command palette APIs.}
+            \resumeItem{Implemented an Obsidian-compatible vault index with Tantivy, backlinks and JSON Canvas, opening 20k notes in 300ms.}
+          \resumeItemListEnd
+
+      \resumeProjectHeading
+          {\textbf{\href{https://github.com/afontaine/reverie}{Reverie}} $|$ \emph{PyTorch, CUDA, WebGPU, WGSL, TypeScript}}{}
+          \resumeItemListStart
+            \resumeItem{\textit{A playable neural game engine: an action-conditioned diffusion world model of DOOM running entirely in the browser.}}
+            \resumeItem{Trained a latent diffusion world model on 140h of ViZDoom agent gameplay, stabilizing rollouts with noise augmentation.}
+            \resumeItem{Reduced the 20-step sampler to 2 steps through consistency distillation, reaching 27.8 PSNR on next frame prediction.}
+            \resumeItem{Wrote fused attention and int8 matmul WGSL kernels, running the 60M model at 20 FPS in Chrome on a MacBook Air.}
+          \resumeItemListEnd
+
+    \resumeSubHeadingListEnd
+
+
+%-----------SKILLS-----------
+\section{Skills}
+ \begin{itemize}[leftmargin=0in, label={}]
+    \small{\item{
+    \textbf{Programming Languages:} Rust, C++, Python, TypeScript, JavaScript, C, Go, WGSL. \\
+    \textbf{Frameworks and Libraries:} PyTorch, JAX, Triton, vLLM, FastAPI, React, Angular, GPUI, Wasmtime, Tree-sitter, Tantivy. \\
+    \textbf{Tools:} Git, Linux, Docker, Kubernetes, PostgreSQL, Spanner, Bazel, GCP, AWS, Firecracker, WebGPU, CUDA, MCP. \\
+    \textbf{Languages:} • Italian: C2 (Native) • English: C2 (Fluent) • French: C1 (Advanced) • German: B2 (Intermediate). \\
+    }}
+ \end{itemize}
+
+
+\end{document}
